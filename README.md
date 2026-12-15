@@ -17,7 +17,7 @@ I care about the parts a user actually touches: a form that says what went wrong
 | --- | --- | --- |
 | [Pharmacy Management System](https://github.com/tukabelal/Pharmacy-Management-System) | Front end for a pharmacy: items, inventory, suppliers, customers, invoices in and out, reports | React, Vite, React Router |
 | [To-Do List](https://github.com/tukabelal/To-Do-List) | Task manager with inline editing, filters, and bulk delete | React, Vite |
-| [Football Player Card](https://github.com/tukabelal/footbal-card) | Reusable player card component driven entirely by props | Next.js, React |
+| [Football Player Card](https://github.com/tukabelal/footbal-card) | Reusable player card rendered from per-player data objects | Next.js, React |
 | [University CRUD System](https://github.com/tukabelal/CRUD-Using-PHP) | Records system for students, doctors, courses and departments | PHP, MySQL, Bootstrap |
 
 ## Now

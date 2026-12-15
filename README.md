@@ -23,3 +23,7 @@ I care about the parts a user actually touches: a form that says what went wrong
 ## Now
 
 Based in Tanta, Egypt. Open to frontend developer roles.
+
+## Get in touch
+
+LinkedIn: [tuka-belal](https://www.linkedin.com/in/tuka-belal/)

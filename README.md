@@ -6,7 +6,7 @@ I care about the parts a user actually touches: a form that says what went wrong
 
 ## What I work with
 
-- React (hooks, props, component state), Vite, Next.js
+- React (hooks, props, component state), TypeScript, Vite, Next.js
 - JavaScript (ES6+), HTML, CSS, React Router
 - PHP and MySQL for the backend side of my projects
 - Git and GitHub
@@ -29,6 +29,7 @@ These are personal projects and every repo is public. The client e-learning work
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [Floral E-commerce](https://github.com/tukabelal/floral-E-commerce-project) | Plant and garden shop with cart, login and product pages: React + Vite front end, TanStack Query, and an Express API with accounts and tests. [Live demo](https://tukabelal.github.io/floral-E-commerce-project/) | React, Vite, TanStack Query, Express |
 | [Pharmacy Management System](https://github.com/tukabelal/Pharmacy-Management-System) | Front end for a pharmacy: items, inventory, suppliers, customers, invoices in and out, reports | React, Vite, React Router |
 | [To-Do List](https://github.com/tukabelal/To-Do-List) | Task manager with inline editing, filters, and bulk delete | React, Vite |
 | [Football Player Card](https://github.com/tukabelal/footbal-card) | Reusable player card rendered from per-player data objects | Next.js, React |
@@ -36,7 +37,7 @@ These are personal projects and every repo is public. The client e-learning work
 
 ## Now
 
-Based in Tanta, Egypt. Open to frontend developer roles.
+Based in Giza, 6th October. Open to frontend developer roles.
 
 ## Get in touch
 
